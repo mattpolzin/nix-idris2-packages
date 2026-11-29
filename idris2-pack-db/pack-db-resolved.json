@@ -1058,8 +1058,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/buzden/deptycheck",
-      "rev": "18fc166edccb0ed67c3b5471069ba40a2231a010",
-      "hash": "sha256-v2BZoxezCoUlOZs5qsx0BYZErWKmS2/EcmYVVln3WUw="
+      "rev": "e4a324f73e341851f900a013e7d55fe7ff605e47",
+      "hash": "sha256-8eMbqUQgImcuYMG5MGeW+0gMJjcOf9w4xaiE/hjOYXE="
     },
     "ipkgJson": {
       "name": "deptycheck",
@@ -1076,7 +1076,7 @@
         "specialise-data",
         "typelevel-emptiness-collections"
       ],
-      "version": "0.0.261125",
+      "version": "0.0.261127",
       "authors": "Denis Buzdalov",
       "license": "MPL-2.0",
       "brief": "Property-based testing with dependent types",
@@ -1333,8 +1333,8 @@
     "ipkgDir": "elab-util-extra",
     "src": {
       "url": "https://github.com/buzden/deptycheck",
-      "rev": "18fc166edccb0ed67c3b5471069ba40a2231a010",
-      "hash": "sha256-v2BZoxezCoUlOZs5qsx0BYZErWKmS2/EcmYVVln3WUw="
+      "rev": "e4a324f73e341851f900a013e7d55fe7ff605e47",
+      "hash": "sha256-8eMbqUQgImcuYMG5MGeW+0gMJjcOf9w4xaiE/hjOYXE="
     },
     "ipkgJson": {
       "name": "elab-util-extra",
@@ -2484,8 +2484,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-indexed-graph",
-      "rev": "0fb7f6e01ee6f19ced2c89f489fb95539b08d489",
-      "hash": "sha256-H6wDm+RMgmYG1AyLbJjlQ2L9JJdXxcW+I3bSsDl4FJc="
+      "rev": "3c3d4450a1dd876cda75f9fa60e03ebf22eb82c9",
+      "hash": "sha256-7+y4a7ooFdlPbLe1UxXgl+tcSr30h7nJ0I1dpZwdewo="
     },
     "ipkgJson": {
       "name": "indexed-graph",
