@@ -576,8 +576,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-chem",
-      "rev": "9dd406ebb4a8ddcc24fbb69eed97dcbadbd86f27",
-      "hash": "sha256-yaLCm6WDrPZ0RD7uoaW69JJXbTaqIn6b8NNPJ6vNaYk="
+      "rev": "28cc68c691b0947e78e673b71054568ce6ba99d6",
+      "hash": "sha256-sMSKdO0T+pRFsWNwmfZv0LFEzEvtuTnobGnfmushEiE="
     },
     "ipkgJson": {
       "name": "chem",
@@ -603,8 +603,8 @@
     "ipkgDir": "chem-generators",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-chem",
-      "rev": "9dd406ebb4a8ddcc24fbb69eed97dcbadbd86f27",
-      "hash": "sha256-yaLCm6WDrPZ0RD7uoaW69JJXbTaqIn6b8NNPJ6vNaYk="
+      "rev": "28cc68c691b0947e78e673b71054568ce6ba99d6",
+      "hash": "sha256-sMSKdO0T+pRFsWNwmfZv0LFEzEvtuTnobGnfmushEiE="
     },
     "ipkgJson": {
       "name": "chem-generators",
@@ -708,8 +708,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/idris-community/idris2-containers",
-      "rev": "11c08113c6d00b558fba6943053c743a0a70b3e8",
-      "hash": "sha256-0to6foaORTIeyJHJI0yyeJ0zbuvCuvquioIYaBK5rMc="
+      "rev": "63713d23769673f46aca290bf4a6b3cd485bce92",
+      "hash": "sha256-DZYoGkDsIBPf4gvX2bJw/xmuz8U1arT6EEgxfpx528Y="
     },
     "ipkgJson": {
       "name": "containers",
@@ -4449,8 +4449,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/DepTyCheck/idris2-specialise-data",
-      "rev": "3a2844d93b8af95a8f9726da367a66f830a36768",
-      "hash": "sha256-EPWkavoT/0vaIQZ4S28FuMThlLJal7rQDfB1zJHMfeE="
+      "rev": "90b12dc128f50b1a8066ddfaea16fba53375b020",
+      "hash": "sha256-LZ4orijAAmi4aPzOytij/QTqgYUOISKbGoKFhYT85WI="
     },
     "ipkgJson": {
       "name": "specialise-data",
