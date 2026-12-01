@@ -273,11 +273,11 @@
     "idris2PackDbSrc": {
       "flake": false,
       "locked": {
-        "lastModified": 1795922668,
-        "narHash": "sha256-Pq7EKQIoyDqc1TZEoHNanZttCxFlGH47Gq/eu9/wi7c=",
+        "lastModified": 1796010543,
+        "narHash": "sha256-/7Dcwg76g55YF9O3s9X8JblWKbbXzV1t5//sfM42fNA=",
         "owner": "stefan-hoeck",
         "repo": "idris2-pack-db",
-        "rev": "09820d7443d94e38ddce62aa5c8e78d5167af59f",
+        "rev": "1cd4de3b6d7b29c15160c3a8701540de5c77339b",
         "type": "github"
       },
       "original": {
@@ -349,11 +349,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795959198,
-        "narHash": "sha256-HunDlGCH5bjca3BHwRWYAEysLtHazGhqteeKXWH04Pk=",
+        "lastModified": 1796020869,
+        "narHash": "sha256-jUnXp3BS27F5TjsJ9xoY1wd+FWLFX8XU2AI+4c2gSBo=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "d9479961b0aad699cf4ab2f6b5b4d8751dabeaea",
+        "rev": "7687e73ff4391c39d61e37f5628756e47bfb0cdf",
         "type": "github"
       },
       "original": {
