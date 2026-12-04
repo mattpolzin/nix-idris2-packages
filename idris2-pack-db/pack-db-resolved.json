@@ -576,8 +576,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-chem",
-      "rev": "eaba5e6fe282b68eeaaf245f819ebe5e5bb80618",
-      "hash": "sha256-iVCrFXF6n7imbv0oS0w3lyXXt5yC5nL9cF+GfPhStHQ="
+      "rev": "87c69748f12e7e6400bad3d2298ba7fc3c5885aa",
+      "hash": "sha256-Xsp6xeXItb2i2EEGR4DI6eZaTmfo94DGLkc482d3c4g="
     },
     "ipkgJson": {
       "name": "chem",
@@ -603,8 +603,8 @@
     "ipkgDir": "chem-generators",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-chem",
-      "rev": "eaba5e6fe282b68eeaaf245f819ebe5e5bb80618",
-      "hash": "sha256-iVCrFXF6n7imbv0oS0w3lyXXt5yC5nL9cF+GfPhStHQ="
+      "rev": "87c69748f12e7e6400bad3d2298ba7fc3c5885aa",
+      "hash": "sha256-Xsp6xeXItb2i2EEGR4DI6eZaTmfo94DGLkc482d3c4g="
     },
     "ipkgJson": {
       "name": "chem-generators",
@@ -708,8 +708,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/idris-community/idris2-containers",
-      "rev": "63713d23769673f46aca290bf4a6b3cd485bce92",
-      "hash": "sha256-DZYoGkDsIBPf4gvX2bJw/xmuz8U1arT6EEgxfpx528Y="
+      "rev": "85530a1b305996274793f75a4db5fa9e09ddf1a2",
+      "hash": "sha256-H3DIapb1r8kLW1WaDLElHOTgWGxDC/j9twdUDWJD92k="
     },
     "ipkgJson": {
       "name": "containers",
@@ -916,8 +916,8 @@
     "ipkgDir": "cyby-css",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-cyby-draw",
-      "rev": "54157e9b09a08e87698a508e47ee88a6f845cb5e",
-      "hash": "sha256-6dacn1TQRZU7RtdiIZdr6JybnyQm0PZ6Pojmb91MoV8="
+      "rev": "40940707ee9e10483ef9adde3f0456f5bdce1aa0",
+      "hash": "sha256-kHKHSfRBIdh+g8wxku5jc8iwvLZcTOuuo1WKEgaDDcY="
     },
     "ipkgJson": {
       "name": "cyby-css",
@@ -938,8 +938,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-cyby-draw",
-      "rev": "54157e9b09a08e87698a508e47ee88a6f845cb5e",
-      "hash": "sha256-6dacn1TQRZU7RtdiIZdr6JybnyQm0PZ6Pojmb91MoV8="
+      "rev": "40940707ee9e10483ef9adde3f0456f5bdce1aa0",
+      "hash": "sha256-kHKHSfRBIdh+g8wxku5jc8iwvLZcTOuuo1WKEgaDDcY="
     },
     "ipkgJson": {
       "name": "cyby-draw",
