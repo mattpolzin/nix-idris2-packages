@@ -708,8 +708,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/idris-community/idris2-containers",
-      "rev": "85530a1b305996274793f75a4db5fa9e09ddf1a2",
-      "hash": "sha256-H3DIapb1r8kLW1WaDLElHOTgWGxDC/j9twdUDWJD92k="
+      "rev": "2c72d4912cd8b72651161251c55822162d36b78d",
+      "hash": "sha256-VOI2c2Ml0SETI5eAjT2wyKHn1zCXQEw9T9yrCU0Pnf8="
     },
     "ipkgJson": {
       "name": "containers",
@@ -3690,8 +3690,8 @@
     "ipkgDir": "pjrt-plugins/xla-cpu",
     "src": {
       "url": "https://codeberg.org/joelberkeley/spidr",
-      "rev": "7cbac073b7420648706aef71291e1c400e34cdb7",
-      "hash": "sha256-bN6wFIPNmk3vcJWoIkOn4Yd726UXIUPA1bMGseEwZuU="
+      "rev": "4135f5a0d4509344a1f72067ca064675f60ddbc4",
+      "hash": "sha256-Lo5jFG2PRXislLi8zmQtd/lAofNB16BoW5TDRChsacc="
     },
     "ipkgJson": {
       "name": "pjrt-plugin-xla-cpu",
@@ -3712,8 +3712,8 @@
     "ipkgDir": "pjrt-plugins/xla-cuda",
     "src": {
       "url": "https://codeberg.org/joelberkeley/spidr",
-      "rev": "7cbac073b7420648706aef71291e1c400e34cdb7",
-      "hash": "sha256-bN6wFIPNmk3vcJWoIkOn4Yd726UXIUPA1bMGseEwZuU="
+      "rev": "4135f5a0d4509344a1f72067ca064675f60ddbc4",
+      "hash": "sha256-Lo5jFG2PRXislLi8zmQtd/lAofNB16BoW5TDRChsacc="
     },
     "ipkgJson": {
       "name": "pjrt-plugin-xla-cuda",
@@ -3734,8 +3734,8 @@
     "ipkgDir": "pjrt-plugins/xla-rocm",
     "src": {
       "url": "https://codeberg.org/joelberkeley/spidr",
-      "rev": "7cbac073b7420648706aef71291e1c400e34cdb7",
-      "hash": "sha256-bN6wFIPNmk3vcJWoIkOn4Yd726UXIUPA1bMGseEwZuU="
+      "rev": "4135f5a0d4509344a1f72067ca064675f60ddbc4",
+      "hash": "sha256-Lo5jFG2PRXislLi8zmQtd/lAofNB16BoW5TDRChsacc="
     },
     "ipkgJson": {
       "name": "pjrt-plugin-xla-rocm",
@@ -4474,8 +4474,8 @@
     "ipkgDir": "spidr",
     "src": {
       "url": "https://codeberg.org/joelberkeley/spidr",
-      "rev": "7cbac073b7420648706aef71291e1c400e34cdb7",
-      "hash": "sha256-bN6wFIPNmk3vcJWoIkOn4Yd726UXIUPA1bMGseEwZuU="
+      "rev": "4135f5a0d4509344a1f72067ca064675f60ddbc4",
+      "hash": "sha256-Lo5jFG2PRXislLi8zmQtd/lAofNB16BoW5TDRChsacc="
     },
     "ipkgJson": {
       "name": "spidr",
