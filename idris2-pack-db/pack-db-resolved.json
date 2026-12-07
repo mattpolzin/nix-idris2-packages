@@ -708,8 +708,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/idris-community/idris2-containers",
-      "rev": "2c72d4912cd8b72651161251c55822162d36b78d",
-      "hash": "sha256-VOI2c2Ml0SETI5eAjT2wyKHn1zCXQEw9T9yrCU0Pnf8="
+      "rev": "6e2dedcaa466808018e0a7accf81a7cddcd779ca",
+      "hash": "sha256-YESOJTGR6+F+s7J6dHdu+ejeO3yYmn36YVy1Axb7aP8="
     },
     "ipkgJson": {
       "name": "containers",
@@ -4845,8 +4845,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/bgavran/TensorType",
-      "rev": "7715491df8a38e121489187f0a2383523af69d47",
-      "hash": "sha256-OdRyafhNyvLvaofVzNhJLzdallPzKyqXC5LJhJIvNXw="
+      "rev": "9f9127306ad3ad0ae8d1a954118a237385950672",
+      "hash": "sha256-myNUO79VqINaTwdKN24ij1OpSHlp/wUhKcfj78iTk+A="
     },
     "ipkgJson": {
       "name": "tensortype",
