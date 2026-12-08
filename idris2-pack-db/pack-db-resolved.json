@@ -708,8 +708,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/idris-community/idris2-containers",
-      "rev": "6e2dedcaa466808018e0a7accf81a7cddcd779ca",
-      "hash": "sha256-YESOJTGR6+F+s7J6dHdu+ejeO3yYmn36YVy1Axb7aP8="
+      "rev": "863db7bcd137d1391536106d4f63f50331f2874b",
+      "hash": "sha256-Uly1qO3lGtT0UPEAnJ0iWTwiWPFfJfxs3qtecz8gpUY="
     },
     "ipkgJson": {
       "name": "containers",
