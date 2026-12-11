@@ -576,8 +576,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-chem",
-      "rev": "87c69748f12e7e6400bad3d2298ba7fc3c5885aa",
-      "hash": "sha256-Xsp6xeXItb2i2EEGR4DI6eZaTmfo94DGLkc482d3c4g="
+      "rev": "b88848c6ad8dd6c6f859a7470541b7fee56265ee",
+      "hash": "sha256-e9KvLb+QIgxbeHFoeLFVIqT2oiMUMSpDrgBN9nebYRI="
     },
     "ipkgJson": {
       "name": "chem",
@@ -603,8 +603,8 @@
     "ipkgDir": "chem-generators",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-chem",
-      "rev": "87c69748f12e7e6400bad3d2298ba7fc3c5885aa",
-      "hash": "sha256-Xsp6xeXItb2i2EEGR4DI6eZaTmfo94DGLkc482d3c4g="
+      "rev": "b88848c6ad8dd6c6f859a7470541b7fee56265ee",
+      "hash": "sha256-e9KvLb+QIgxbeHFoeLFVIqT2oiMUMSpDrgBN9nebYRI="
     },
     "ipkgJson": {
       "name": "chem-generators",
@@ -3690,8 +3690,8 @@
     "ipkgDir": "pjrt-plugins/xla-cpu",
     "src": {
       "url": "https://codeberg.org/joelberkeley/spidr",
-      "rev": "4135f5a0d4509344a1f72067ca064675f60ddbc4",
-      "hash": "sha256-Lo5jFG2PRXislLi8zmQtd/lAofNB16BoW5TDRChsacc="
+      "rev": "7c387008ea55c3cee03c1f645603fae73fc866c6",
+      "hash": "sha256-rj7t2J9QaZROrS8GfBor/vkkUEIuRnW/CAWIM0CHv/E="
     },
     "ipkgJson": {
       "name": "pjrt-plugin-xla-cpu",
@@ -3712,8 +3712,8 @@
     "ipkgDir": "pjrt-plugins/xla-cuda",
     "src": {
       "url": "https://codeberg.org/joelberkeley/spidr",
-      "rev": "4135f5a0d4509344a1f72067ca064675f60ddbc4",
-      "hash": "sha256-Lo5jFG2PRXislLi8zmQtd/lAofNB16BoW5TDRChsacc="
+      "rev": "7c387008ea55c3cee03c1f645603fae73fc866c6",
+      "hash": "sha256-rj7t2J9QaZROrS8GfBor/vkkUEIuRnW/CAWIM0CHv/E="
     },
     "ipkgJson": {
       "name": "pjrt-plugin-xla-cuda",
@@ -3734,8 +3734,8 @@
     "ipkgDir": "pjrt-plugins/xla-rocm",
     "src": {
       "url": "https://codeberg.org/joelberkeley/spidr",
-      "rev": "4135f5a0d4509344a1f72067ca064675f60ddbc4",
-      "hash": "sha256-Lo5jFG2PRXislLi8zmQtd/lAofNB16BoW5TDRChsacc="
+      "rev": "7c387008ea55c3cee03c1f645603fae73fc866c6",
+      "hash": "sha256-rj7t2J9QaZROrS8GfBor/vkkUEIuRnW/CAWIM0CHv/E="
     },
     "ipkgJson": {
       "name": "pjrt-plugin-xla-rocm",
@@ -4193,8 +4193,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/Matthew-Mosior/idris2-resource-pool",
-      "rev": "c809a7426745880653e66a0046a30eddd813076e",
-      "hash": "sha256-4cky3DbfLFcXPNk82JcyXtFE3Rn/Jd23E0XPI8m99rg="
+      "rev": "f6e017698b0f1336bf812fe8b2a1ef1eacfae82f",
+      "hash": "sha256-PIg32GClNAaXpZbh4MIt29S21B/0aR71oOYg4xrzUGE="
     },
     "ipkgJson": {
       "name": "resource-pool",
@@ -4474,8 +4474,8 @@
     "ipkgDir": "spidr",
     "src": {
       "url": "https://codeberg.org/joelberkeley/spidr",
-      "rev": "4135f5a0d4509344a1f72067ca064675f60ddbc4",
-      "hash": "sha256-Lo5jFG2PRXislLi8zmQtd/lAofNB16BoW5TDRChsacc="
+      "rev": "7c387008ea55c3cee03c1f645603fae73fc866c6",
+      "hash": "sha256-rj7t2J9QaZROrS8GfBor/vkkUEIuRnW/CAWIM0CHv/E="
     },
     "ipkgJson": {
       "name": "spidr",
