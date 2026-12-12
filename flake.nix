@@ -10,7 +10,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     idris2Lsp = {
-      url = "github:/idris-community/idris2-lsp/9a2f0ad6a95815fe3ed438ddba08c95574a4de54";
+      url = "github:/idris-community/idris2-lsp/3944b11f6f7caf7b2dc8112f6d7b2f3d49d8b95c";
       inputs.idris.follows = "idris2";
       inputs.nixpkgs.follows = "nixpkgs";
     };

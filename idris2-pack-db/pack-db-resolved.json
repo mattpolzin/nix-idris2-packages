@@ -2220,8 +2220,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/idris-community/idris2-lsp",
-      "rev": "9a2f0ad6a95815fe3ed438ddba08c95574a4de54",
-      "hash": "sha256-2bzsSxoI1JAIimxg91PT0ft4GAhgl99NJfCNk+vvsew="
+      "rev": "3944b11f6f7caf7b2dc8112f6d7b2f3d49d8b95c",
+      "hash": "sha256-qRfzPUiUUTiEeYaeKcRlHNtto61BHpUs+YX1cvonvUM="
     },
     "ipkgJson": {
       "name": "idris2-lsp",
