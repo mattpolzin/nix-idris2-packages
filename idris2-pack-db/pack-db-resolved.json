@@ -576,8 +576,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-chem",
-      "rev": "b88848c6ad8dd6c6f859a7470541b7fee56265ee",
-      "hash": "sha256-e9KvLb+QIgxbeHFoeLFVIqT2oiMUMSpDrgBN9nebYRI="
+      "rev": "aa9b760128f0c0b3b438a1aba0b07b9e26c92b41",
+      "hash": "sha256-ehd9NYox4ySuOea6OF/Cx6Rn4VaHce6wITvTyDd9fpI="
     },
     "ipkgJson": {
       "name": "chem",
@@ -603,8 +603,8 @@
     "ipkgDir": "chem-generators",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-chem",
-      "rev": "b88848c6ad8dd6c6f859a7470541b7fee56265ee",
-      "hash": "sha256-e9KvLb+QIgxbeHFoeLFVIqT2oiMUMSpDrgBN9nebYRI="
+      "rev": "aa9b760128f0c0b3b438a1aba0b07b9e26c92b41",
+      "hash": "sha256-ehd9NYox4ySuOea6OF/Cx6Rn4VaHce6wITvTyDd9fpI="
     },
     "ipkgJson": {
       "name": "chem-generators",
