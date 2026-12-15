@@ -1058,8 +1058,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/buzden/deptycheck",
-      "rev": "4989882f333d2bd306e7b8b74dfb291650f32545",
-      "hash": "sha256-nBUkuV6tX+Wi5u3fmVsCV4gtcsRjGqejB974ceuNp74="
+      "rev": "db26f71c27d3639db2b4820aec4ff3414f29f61c",
+      "hash": "sha256-wMDwLCu2gbgdufgIshfDndZd0My/dq+A4Asu5xwZ4BM="
     },
     "ipkgJson": {
       "name": "deptycheck",
@@ -1333,8 +1333,8 @@
     "ipkgDir": "elab-util-extra",
     "src": {
       "url": "https://github.com/buzden/deptycheck",
-      "rev": "4989882f333d2bd306e7b8b74dfb291650f32545",
-      "hash": "sha256-nBUkuV6tX+Wi5u3fmVsCV4gtcsRjGqejB974ceuNp74="
+      "rev": "db26f71c27d3639db2b4820aec4ff3414f29f61c",
+      "hash": "sha256-wMDwLCu2gbgdufgIshfDndZd0My/dq+A4Asu5xwZ4BM="
     },
     "ipkgJson": {
       "name": "elab-util-extra",

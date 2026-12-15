@@ -197,17 +197,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797018654,
-        "narHash": "sha256-tSFCeF8dNYaNoA5MDvlOT4t1YsDW+KowQAKrvKt9o7E=",
+        "lastModified": 1797162907,
+        "narHash": "sha256-VVzuNVBVB331Sy4Akul04EnWIWS39tyoymcPlhFBq88=",
         "owner": "idris-lang",
         "repo": "idris2",
-        "rev": "c592ee92ac120249b023359a1be44b2f2933f256",
+        "rev": "3c872b80521213a3baf5edbf132421e2c13499a0",
         "type": "github"
       },
       "original": {
         "owner": "idris-lang",
         "repo": "idris2",
-        "rev": "c592ee92ac120249b023359a1be44b2f2933f256",
+        "rev": "3c872b80521213a3baf5edbf132421e2c13499a0",
         "type": "github"
       }
     },
@@ -307,11 +307,11 @@
     "idris2PackDbSrc": {
       "flake": false,
       "locked": {
-        "lastModified": 1797156686,
-        "narHash": "sha256-nORr43zrs61W6SBHDyFq4v6ggSpPCqp+TO2CZHaECgE=",
+        "lastModified": 1797246625,
+        "narHash": "sha256-FPiE1NcQkXlanmpTzLXzdGHlQUEIEtiZ73oUhmGi0W4=",
         "owner": "stefan-hoeck",
         "repo": "idris2-pack-db",
-        "rev": "11c37f0a9d59a7bfd09eaafd91e049e64fa7652f",
+        "rev": "f391cc7029fdc8afc8f0312379ba9dce65aeec07",
         "type": "github"
       },
       "original": {
