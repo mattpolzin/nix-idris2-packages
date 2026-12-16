@@ -6,7 +6,7 @@
       flake = false;
     };
     idris2 = {
-      url = "github:/idris-lang/idris2/3c872b80521213a3baf5edbf132421e2c13499a0";
+      url = "github:/idris-lang/idris2/7727b3047a6fdb14df02b8076e0f264301204afd";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     idris2Lsp = {
