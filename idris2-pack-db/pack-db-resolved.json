@@ -27,8 +27,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-algebra",
-      "rev": "45ebdcd6808e694994cb9639598bb27cad64df4b",
-      "hash": "sha256-4eWEa8UHtySig8KwZR3aZDbTRi6npWGxdUgDNkATa3E="
+      "rev": "c2e43435cbd0fc52ea37167bc75b054cc9d0ce9f",
+      "hash": "sha256-0XoYMnCJVCUQpvJ1lbK06Wpv6HlxeAsS3YRRbjXOzQY="
     },
     "ipkgJson": {
       "name": "algebra",
@@ -89,8 +89,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-array",
-      "rev": "81a943b09186a06b5c0fad984fa94465e5da8686",
-      "hash": "sha256-P76wfUO+InZwk7ETzN5fF4aeUOqs9gy/c5QiSMhRDz8="
+      "rev": "f8cadcce589f14ea8586fae4fded3db9afb9e12b",
+      "hash": "sha256-vWdZTOHN7KIRKpAJI2N1fhZNeupfqP6aEbGECOX4JRM="
     },
     "ipkgJson": {
       "name": "array",
@@ -133,8 +133,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-async",
-      "rev": "b5d7caa9f73891886e76515d51be551201e4c026",
-      "hash": "sha256-3SBKxM8wbTtxwH/iarNTZ/oX68M3FdOmQZC208HKyWY="
+      "rev": "b92c3b6121de4e0a77712fd48cf49cae7ba180e1",
+      "hash": "sha256-kYgXlA3Dj9dc7THfIppnSsY82bqeEwd93EH3pMLEGPs="
     },
     "ipkgJson": {
       "name": "async",
@@ -157,8 +157,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-async-dom",
-      "rev": "d9117ad305ca434b94af10b96f3b9aefbb1fc2f9",
-      "hash": "sha256-rW6ePfz47tDwyffIMd0/j91FEkEw5pb8CzgxxyyVq7A="
+      "rev": "8aa6e0f840c3d8297fed6cfe1f8dd7f5487780df",
+      "hash": "sha256-P7gIbjjz0egmUJId1gDxEwzMcOamTxVp94oa/XD7P/A="
     },
     "ipkgJson": {
       "name": "async-dom",
@@ -182,8 +182,8 @@
     "ipkgDir": "extra",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-async-dom",
-      "rev": "d9117ad305ca434b94af10b96f3b9aefbb1fc2f9",
-      "hash": "sha256-rW6ePfz47tDwyffIMd0/j91FEkEw5pb8CzgxxyyVq7A="
+      "rev": "8aa6e0f840c3d8297fed6cfe1f8dd7f5487780df",
+      "hash": "sha256-P7gIbjjz0egmUJId1gDxEwzMcOamTxVp94oa/XD7P/A="
     },
     "ipkgJson": {
       "name": "async-dom-extra",
@@ -203,8 +203,8 @@
     "ipkgDir": "async-epoll",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-async",
-      "rev": "b5d7caa9f73891886e76515d51be551201e4c026",
-      "hash": "sha256-3SBKxM8wbTtxwH/iarNTZ/oX68M3FdOmQZC208HKyWY="
+      "rev": "b92c3b6121de4e0a77712fd48cf49cae7ba180e1",
+      "hash": "sha256-kYgXlA3Dj9dc7THfIppnSsY82bqeEwd93EH3pMLEGPs="
     },
     "ipkgJson": {
       "name": "async-epoll",
@@ -224,8 +224,8 @@
     "ipkgDir": "async-js",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-async",
-      "rev": "b5d7caa9f73891886e76515d51be551201e4c026",
-      "hash": "sha256-3SBKxM8wbTtxwH/iarNTZ/oX68M3FdOmQZC208HKyWY="
+      "rev": "b92c3b6121de4e0a77712fd48cf49cae7ba180e1",
+      "hash": "sha256-kYgXlA3Dj9dc7THfIppnSsY82bqeEwd93EH3pMLEGPs="
     },
     "ipkgJson": {
       "name": "async-js",
@@ -246,8 +246,8 @@
     "ipkgDir": "async-posix",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-async",
-      "rev": "b5d7caa9f73891886e76515d51be551201e4c026",
-      "hash": "sha256-3SBKxM8wbTtxwH/iarNTZ/oX68M3FdOmQZC208HKyWY="
+      "rev": "b92c3b6121de4e0a77712fd48cf49cae7ba180e1",
+      "hash": "sha256-kYgXlA3Dj9dc7THfIppnSsY82bqeEwd93EH3pMLEGPs="
     },
     "ipkgJson": {
       "name": "async-posix",
@@ -268,8 +268,8 @@
     "ipkgDir": "async-spec",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-async",
-      "rev": "b5d7caa9f73891886e76515d51be551201e4c026",
-      "hash": "sha256-3SBKxM8wbTtxwH/iarNTZ/oX68M3FdOmQZC208HKyWY="
+      "rev": "b92c3b6121de4e0a77712fd48cf49cae7ba180e1",
+      "hash": "sha256-kYgXlA3Dj9dc7THfIppnSsY82bqeEwd93EH3pMLEGPs="
     },
     "ipkgJson": {
       "name": "async-spec",
@@ -291,8 +291,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-barbies",
-      "rev": "257201868668f94884a12c3de3b48ed84fce3a07",
-      "hash": "sha256-XpiCkFjIIXB9LyH0RunvTYDKgfivhVmVspT8CVmR+u8="
+      "rev": "2ee8489ddf3f454d1ff54bf66fb725cee1806e05",
+      "hash": "sha256-RH1Kci8UQ03Goap16ac7QgaBnDql6USGxFYPaEgOFLs="
     },
     "ipkgJson": {
       "name": "barbies",
@@ -504,8 +504,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-bytestring",
-      "rev": "1c5c6160eef2a91b222d219383af6901c74b57e0",
-      "hash": "sha256-ae8ZfS+Je6K1tWNTzVqgPgbuRxcA51dzg5lChpiT52w="
+      "rev": "c275f407ce73354e89104323e1557f1a97b68bb2",
+      "hash": "sha256-App6yuf64Hca7k/XwgWhY/7rTnKaE/qNhAaxred9fM0="
     },
     "ipkgJson": {
       "name": "bytestring",
@@ -576,8 +576,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-chem",
-      "rev": "f4967f4b76b6b2aa82a0de2b089defa50b9b7936",
-      "hash": "sha256-FXWSE8/rB5hkxl4+ZB8+deilfPYXKmiIlKXIurrBXLc="
+      "rev": "a797e79454adc11363ec1547b79c4cdc598d5888",
+      "hash": "sha256-Y9AXxGIB2TB8xDdetGI1JHAKdkP3QTOvkGVp0pUQ90E="
     },
     "ipkgJson": {
       "name": "chem",
@@ -603,8 +603,8 @@
     "ipkgDir": "chem-generators",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-chem",
-      "rev": "f4967f4b76b6b2aa82a0de2b089defa50b9b7936",
-      "hash": "sha256-FXWSE8/rB5hkxl4+ZB8+deilfPYXKmiIlKXIurrBXLc="
+      "rev": "a797e79454adc11363ec1547b79c4cdc598d5888",
+      "hash": "sha256-Y9AXxGIB2TB8xDdetGI1JHAKdkP3QTOvkGVp0pUQ90E="
     },
     "ipkgJson": {
       "name": "chem-generators",
@@ -708,8 +708,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/idris-community/idris2-containers",
-      "rev": "c016c77c6fd84de725e6bca19d6fcd52d0a7beca",
-      "hash": "sha256-6UIBo/CYzFDbhH5juTnlv7ZEB/fHhYOnIWc8qtDIdhE="
+      "rev": "6cfa4998d8e23332317380110c1ffda14ec02ab2",
+      "hash": "sha256-QZgmiTWPkn9GMiol0KkBq9nGX+SZ8aRcNViZiKcMTPA="
     },
     "ipkgJson": {
       "name": "containers",
@@ -841,8 +841,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-cptr",
-      "rev": "5a7628dee2f14f7f3cd6ff287c084acf118a6efa",
-      "hash": "sha256-XzI2Gpxq1Y6NPpB1TOm+5yQo9/AseFlJ+6t5Fr0TfbQ="
+      "rev": "e24011f3f305ba64e3e001de0e54e1237ba0a172",
+      "hash": "sha256-WofQ/5ueJQ46DFsy2bDOzVVomDNP+NyKMdQ/O+2/Z64="
     },
     "ipkgJson": {
       "name": "cptr",
@@ -895,8 +895,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-css",
-      "rev": "de7e9dba95dad7c3e873e41ef94c8eb8c4697cef",
-      "hash": "sha256-eV5lokIEt29Ej3Tbh5Ikvqt1FM6yqEjLQzZaQdFU77c="
+      "rev": "c2fcb4ed337a5256aa623d374ae01f9695195c1a",
+      "hash": "sha256-gyE5UwrNihSas1fxEfD5k9cavXZEVz0lkv0AQmyv+Oo="
     },
     "ipkgJson": {
       "name": "css",
@@ -916,8 +916,8 @@
     "ipkgDir": "cyby-css",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-cyby-draw",
-      "rev": "40940707ee9e10483ef9adde3f0456f5bdce1aa0",
-      "hash": "sha256-kHKHSfRBIdh+g8wxku5jc8iwvLZcTOuuo1WKEgaDDcY="
+      "rev": "e8b1d2e65adbad0120844e0d6d34c7fa11a9019f",
+      "hash": "sha256-mBbp8UtbMuYAuworqWu9F5JJfThpUyPrD3oFdWO6Grc="
     },
     "ipkgJson": {
       "name": "cyby-css",
@@ -938,8 +938,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-cyby-draw",
-      "rev": "40940707ee9e10483ef9adde3f0456f5bdce1aa0",
-      "hash": "sha256-kHKHSfRBIdh+g8wxku5jc8iwvLZcTOuuo1WKEgaDDcY="
+      "rev": "e8b1d2e65adbad0120844e0d6d34c7fa11a9019f",
+      "hash": "sha256-mBbp8UtbMuYAuworqWu9F5JJfThpUyPrD3oFdWO6Grc="
     },
     "ipkgJson": {
       "name": "cyby-draw",
@@ -966,8 +966,8 @@
     "ipkgDir": "darray",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-array",
-      "rev": "81a943b09186a06b5c0fad984fa94465e5da8686",
-      "hash": "sha256-P76wfUO+InZwk7ETzN5fF4aeUOqs9gy/c5QiSMhRDz8="
+      "rev": "f8cadcce589f14ea8586fae4fded3db9afb9e12b",
+      "hash": "sha256-vWdZTOHN7KIRKpAJI2N1fhZNeupfqP6aEbGECOX4JRM="
     },
     "ipkgJson": {
       "name": "darray",
@@ -1128,8 +1128,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-dom",
-      "rev": "2bb2071a849f2ffd07211cb5f23b9e39c9ded319",
-      "hash": "sha256-iusWo5+5MBzUxszxeY6XayQl7+ThX13XckKlkdir3Bc="
+      "rev": "b955d7422b2a6a202c866bc67808de4c789e8fe5",
+      "hash": "sha256-bda0zHBqamteGd2zpN23zEKNhdAGwQOPJZAmY7odUuo="
     },
     "ipkgJson": {
       "name": "dom",
@@ -1288,8 +1288,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-elab-util",
-      "rev": "90a2363256cbaafd3b0cc4e2bf36003761b6c4f0",
-      "hash": "sha256-gCEJ+tpzM/i2rKABCsyYa3WBb089regWgM84XCSfUiw="
+      "rev": "7e0258ef161bca906780d989f4f25e1838aa2cd1",
+      "hash": "sha256-EWZuwrHu1XVyGLGmJRKR9pnxP0GN673A/6nTbTBnwkA="
     },
     "ipkgJson": {
       "name": "elab-pretty",
@@ -1311,8 +1311,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-elab-util",
-      "rev": "90a2363256cbaafd3b0cc4e2bf36003761b6c4f0",
-      "hash": "sha256-gCEJ+tpzM/i2rKABCsyYa3WBb089regWgM84XCSfUiw="
+      "rev": "7e0258ef161bca906780d989f4f25e1838aa2cd1",
+      "hash": "sha256-EWZuwrHu1XVyGLGmJRKR9pnxP0GN673A/6nTbTBnwkA="
     },
     "ipkgJson": {
       "name": "elab-util",
@@ -1360,8 +1360,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-elin",
-      "rev": "6f858eff7d36ef921c83a5096619af2f8df0554d",
-      "hash": "sha256-2M9AU9GZ+ogaXRs+QD9jSsLEJAWPdMBhCDTW0D+4NIU="
+      "rev": "f1cc317a50b58cdedf565f32325a1b51a81a974a",
+      "hash": "sha256-fqMwP5wU10aKHGlRHDVWO86NuP+k6eTBvivnx1Mh8Nk="
     },
     "ipkgJson": {
       "name": "elin",
@@ -2220,8 +2220,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/idris-community/idris2-lsp",
-      "rev": "935bf4d89963a670f8fc8289019bbee4a3c85a39",
-      "hash": "sha256-kOw3O8tF6vqZr0aLqECQmI2BvxXQgnky97kUMR8d8fk="
+      "rev": "b69feec321efcf72e94a245a59844d791fb6c57e",
+      "hash": "sha256-ESfRDAiWsMQs/e5AAYfw6L7BDEhWKGrkgJwcIUkCCQ4="
     },
     "ipkgJson": {
       "name": "idris2-lsp",
@@ -2538,8 +2538,8 @@
     "ipkgDir": "js",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-dom",
-      "rev": "2bb2071a849f2ffd07211cb5f23b9e39c9ded319",
-      "hash": "sha256-iusWo5+5MBzUxszxeY6XayQl7+ThX13XckKlkdir3Bc="
+      "rev": "b955d7422b2a6a202c866bc67808de4c789e8fe5",
+      "hash": "sha256-bda0zHBqamteGd2zpN23zEKNhdAGwQOPJZAmY7odUuo="
     },
     "ipkgJson": {
       "name": "js",
@@ -2743,8 +2743,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/tokinanpa/idris2-lens",
-      "rev": "d6bae26222a0b2290bf4146279bdc31bb900d527",
-      "hash": "sha256-JV7fdlF39Y0uUlUJsMG6t+X9N+Dd+/twIfb6Rhlg8OU="
+      "rev": "1caf41d85002c3cc310937796fc30a54ebcd28a7",
+      "hash": "sha256-UXVfll4BKZIPyE0yxOoO/e6rAiU+72wmVMABxSUy0gA="
     },
     "ipkgJson": {
       "name": "lens",
@@ -2752,13 +2752,7 @@
         "profunctors",
         "elab-util"
       ],
-      "version": "0.3.0",
-      "langversion": {
-        "lowerInclusive": true,
-        "lowerBound": "0.6.0",
-        "upperInclusive": true,
-        "upperBound": "*"
-      },
+      "version": "0.3.1",
       "authors": "Kiana Sheibani",
       "license": "MIT",
       "brief": "Batteries-included profunctor optics",
@@ -2927,8 +2921,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/Matthew-Mosior/idris2-lsm-rrbvector",
-      "rev": "1f4f53165c113da383f29de0d50dd69534b51e1d",
-      "hash": "sha256-pbxHsiRP299MkdOIqGDrceHATE5sQP1qZJ6LJLUfxzU="
+      "rev": "5704828331c33de6770e991263c2a1800086e427",
+      "hash": "sha256-XZrZPCrrjARpDe07sYMMyELEwq4fyBwOEU3Yphvx7BU="
     },
     "ipkgJson": {
       "name": "lsm-rrbvector",
@@ -3049,8 +3043,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-monocle",
-      "rev": "dfadd93fb1769e7f554262a23b399d0f0886bcc4",
-      "hash": "sha256-cxDCyaROw4xhvmC3kgZl4RQdFaA8+RcwUwVCMAsFRf8="
+      "rev": "c033f3f5fcfd59b0b6e0bb3335bdf5561669d04a",
+      "hash": "sha256-nkgEiHKWtl0oYuhFOwIOwNofow3AdHOL/1+r9szWgqU="
     },
     "ipkgJson": {
       "name": "monocle",
@@ -4082,8 +4076,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/stefan-hoeck/idris2-ref1",
-      "rev": "7c7f732504fe3a1453c0c02060307903af264ab5",
-      "hash": "sha256-U05LNWWXTIBnOuj3WJOJn6Pi5wy0GFQUbEtuCHe1s3s="
+      "rev": "aa3481eb07b371429129830390ebd8b0bbd2a194",
+      "hash": "sha256-shX0VBjXsOgyJu+nA3QKvPky5wzrX5b418f9ItPxpVw="
     },
     "ipkgJson": {
       "name": "ref1",

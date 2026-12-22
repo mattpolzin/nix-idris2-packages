@@ -6,11 +6,11 @@
       flake = false;
     };
     idris2 = {
-      url = "github:/idris-lang/idris2/8943b6eb9cff49cbb3019c264bd60bfc1d36a777";
+      url = "github:/idris-lang/idris2/0f3cee3f0973e7b8d5eb3e23a1308897aee414bb";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     idris2Lsp = {
-      url = "github:/idris-community/idris2-lsp/935bf4d89963a670f8fc8289019bbee4a3c85a39";
+      url = "github:/idris-community/idris2-lsp/b69feec321efcf72e94a245a59844d791fb6c57e";
       inputs.idris.follows = "idris2";
       inputs.nixpkgs.follows = "nixpkgs";
     };
