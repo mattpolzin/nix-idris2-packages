@@ -547,8 +547,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/tokinanpa/cats-and-arrows",
-      "rev": "c3855f1fcbb15448443217af51f0cc9e517a7e2a",
-      "hash": "sha256-L6nXe3hPjljL/68dnc2IBnP28hyHzL6wly71QRUbRd4="
+      "rev": "f444c0aa8483fed3efc88ab4cb4168bb660c793a",
+      "hash": "sha256-DLdVQlP87qsnKAFKEgbJ78a52LAEgC6o96FH/2NwdKQ="
     },
     "ipkgJson": {
       "name": "cats-and-arrows",
@@ -1058,8 +1058,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/buzden/deptycheck",
-      "rev": "353ebbf20901d9b6bbcd1c3ac0a99f85385548a4",
-      "hash": "sha256-ebGdmX2pEPBQrUCyQ1CzyjFQJYr2ul4sowsT68PBTTA="
+      "rev": "dc62428bb55e64e2960fef8c7286269111992652",
+      "hash": "sha256-1e57BQ913EfNn6GCPWkq6l8dSxk8uUJu0sK8dvosu3Q="
     },
     "ipkgJson": {
       "name": "deptycheck",
@@ -1076,7 +1076,7 @@
         "specialise-data",
         "typelevel-emptiness-collections"
       ],
-      "version": "0.0.261213",
+      "version": "0.0.261221",
       "authors": "Denis Buzdalov",
       "license": "MPL-2.0",
       "brief": "Property-based testing with dependent types",
@@ -1333,8 +1333,8 @@
     "ipkgDir": "elab-util-extra",
     "src": {
       "url": "https://github.com/buzden/deptycheck",
-      "rev": "353ebbf20901d9b6bbcd1c3ac0a99f85385548a4",
-      "hash": "sha256-ebGdmX2pEPBQrUCyQ1CzyjFQJYr2ul4sowsT68PBTTA="
+      "rev": "dc62428bb55e64e2960fef8c7286269111992652",
+      "hash": "sha256-1e57BQ913EfNn6GCPWkq6l8dSxk8uUJu0sK8dvosu3Q="
     },
     "ipkgJson": {
       "name": "elab-util-extra",
@@ -2220,8 +2220,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/idris-community/idris2-lsp",
-      "rev": "b69feec321efcf72e94a245a59844d791fb6c57e",
-      "hash": "sha256-ESfRDAiWsMQs/e5AAYfw6L7BDEhWKGrkgJwcIUkCCQ4="
+      "rev": "d0a1ae78637d55a333fdd59ac87b76cb84d9aaaf",
+      "hash": "sha256-hlPrPDDkFdoQjO7odS61FXk/WIGIKRkLnRxVr+fePpk="
     },
     "ipkgJson": {
       "name": "idris2-lsp",
@@ -3178,8 +3178,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/tokinanpa/numidr",
-      "rev": "bd1eee136662ef638628bca9907ae64f1b7538f9",
-      "hash": "sha256-YDQ7ODnZrmBq/G4BKYIO5RgJEdS8WZV2QxFV4JUx7Mw="
+      "rev": "ff4aa20c5cf5c71a6444037660654962fb49aa0e",
+      "hash": "sha256-CJQVSscbyumv0JtBWMqzJGMSYbo2SwDII6tNEKut7T4="
     },
     "ipkgJson": {
       "name": "numidr",
@@ -4037,8 +4037,8 @@
     "ipkgDir": "",
     "src": {
       "url": "https://github.com/tokinanpa/idris2-ratio",
-      "rev": "1bdfde80d70c1dc63df186e32f7c86ba6545dff2",
-      "hash": "sha256-hk03nilUPs64o8lDLHLAoy3Ccp9pZs0OKNz9/npYROQ="
+      "rev": "120ba534fc8f1a518f1300b47588a96ace7e29fa",
+      "hash": "sha256-GeLNTQGDxD1qgi24XF8FsMwG0gIUTcbdfh5ZShCWFxU="
     },
     "ipkgJson": {
       "name": "ratio",
