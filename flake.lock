@@ -281,11 +281,11 @@
     "idris2PackDbSrc": {
       "flake": false,
       "locked": {
-        "lastModified": 1798336210,
-        "narHash": "sha256-48xkXvndzC7/ojbYGyqLfEJZg67cF8gGUPWPhCEGZ+k=",
+        "lastModified": 1798422904,
+        "narHash": "sha256-KNsj+IpTPh1BdVWqNaJTgZaPze3z4S+f9dgOhEIqYEs=",
         "owner": "stefan-hoeck",
         "repo": "idris2-pack-db",
-        "rev": "d62decd4729d61722397e4f01734f42ec79bf65b",
+        "rev": "e19a8d78924ce99b03b270bf7f1a8c94696254d9",
         "type": "github"
       },
       "original": {
